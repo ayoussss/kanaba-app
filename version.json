@@ -1,1 +1,7 @@
-{"code": 29, "name": "2.2.29", "notes": "Downloads, more than one account, moods, weather and prayer times.", "url": "https://raw.githubusercontent.com/ayoussss/kanaba-app/main/kanaba.apk", "sha256": "5c7e70b1b96f151ce5a43011577a74f066ad843bf226c770a5ab9dd7f928f801"}
+{
+ "code": 33,
+ "name": "2.3.33",
+ "notes": "Smoother rows, a new Home and player, your own subtitle look, Quality, and Lite view.",
+ "url": "https://raw.githubusercontent.com/ayoussss/kanaba-app/main/kanaba.apk",
+ "sha256": "0d5093f6da9c54c6b4ff1c859520e608c6b1fe78a282f1518d5667b75992511b"
+}
