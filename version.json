@@ -1,7 +1,7 @@
 {
- "code": 33,
- "name": "2.3.33",
- "notes": "Smoother rows, a new Home and player, your own subtitle look, Quality, and Lite view.",
+ "code": 37,
+ "name": "2.4",
+ "notes": "Pictures while you move through a film, watched marks, light and season colors, faster channels, and a new icon.",
  "url": "https://raw.githubusercontent.com/ayoussss/kanaba-app/main/kanaba.apk",
- "sha256": "0d5093f6da9c54c6b4ff1c859520e608c6b1fe78a282f1518d5667b75992511b"
+ "sha256": "2611fc9ea47884827ac975767bf575b0e5a090b400368f983c6343b24f495f31"
 }
